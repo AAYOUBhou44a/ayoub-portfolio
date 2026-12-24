@@ -72,35 +72,36 @@ function Project() {
                 </div>
 
 
-                {/* HosBank */}
-                <div className="project">
-                    <a
-                        href="https://github.com/fakhrddinelargou/HOS-BANK"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        <img
-                            src={mock04}
-                            className="zoom"
-                            alt="HosBank project"
-                            width="100%"
-                        />
-                    </a>
 
-                    <a
-                        href="https://github.com/fakhrddinelargou/HOS-BANK"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        <h2>HosBank</h2>
-                    </a>
+{/* GeoAssist */}
+<div className="project">
+    <a
+        href="https://github.com/AAYOUBhou44a/GeoAssist"
+        target="_blank"
+        rel="noreferrer"
+    >
+        <img
+            src={mock04}
+            className="zoom"
+            alt="GeoAssist project"
+            width="100%"
+        />
+    </a>
 
-                    <p>
-                        A fictional educational banking web application built
-                        as a team project. It includes authentication, sessions,
-                        role-based access and REST APIs.
-                    </p>
-                </div>
+    <a
+        href="https://github.com/AAYOUBhou44a/GeoAssist"
+        target="_blank"
+        rel="noreferrer"
+    >
+        <h2>GeoAssist</h2>
+    </a>
+
+    <p>
+        A full-stack geolocation-based intervention management
+        platform. It includes technician management, site tracking,
+        intervention management, role-based access and REST APIs.
+    </p>
+</div>
 
 
                 {/* MS Invest Med */}
