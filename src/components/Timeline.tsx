@@ -44,7 +44,7 @@ function Timeline() {
           {/* YouCode */}
           <VerticalTimelineElement
             className="vertical-timeline-element--education"
-            date="2025 - Present"
+            date="2025 - 2027"
             iconStyle={{ background: "#5000ca", color: "rgb(39, 40, 34)" }}
             icon={<FontAwesomeIcon icon={faGraduationCap} />}
           >
