@@ -11,33 +11,50 @@ import "../assets/styles/Expertise.scss";
 
 const labelsFirst = [
     "JavaScript",
-    "Node.js",
-    "Express.js",
+    "TypeScript",
+    "React.js",
+    "Next.js",
     "Vue.js",
-    "PHP",
-    "Laravel",
     "HTML5",
     "CSS3",
     "Tailwind CSS",
+    "Redux Toolkit",
+    "React Query",
 ];
 
 const labelsSecond = [
+    "Node.js",
+    "Express.js",
+    "NestJS",
+    "Laravel",
+    "PHP",
+    "REST APIs",
+    "JWT",
+    "MongoDB",
+    "Mongoose",
     "PostgreSQL",
     "MySQL",
-    "REST APIs",
     "MVC",
-    "Postman",
-    "Docker",
-    "Git",
-    "GitHub",
+    "Modular Architecture",
 ];
 
 const labelsThird = [
-    "Linux",
+    "Docker",
+    "Git",
     "GitHub",
+    "GitHub Actions",
+    "Postman",
+    "Swagger / OpenAPI",
+    "Jest",
+    "Supertest",
+    "LangChain",
+    "RAG",
+    "Embeddings",
+    "Tool Calling",
+    "MCP",
+    "Linux",
     "UML",
     "Agile Scrum",
-    "Trello",
 ];
 
 function Expertise() {
@@ -54,9 +71,10 @@ function Expertise() {
                         <h3>Full Stack Web Development</h3>
 
                         <p>
-                            I build modern web applications with frontend and
-                            backend technologies, focusing on clean code,
-                            REST APIs and practical solutions.
+                            I build modern and responsive web applications
+                            using JavaScript and TypeScript, developing
+                            reusable frontend components and dynamic
+                            user interfaces with modern frameworks.
                         </p>
 
                         <div className="flex-chips">
@@ -79,9 +97,10 @@ function Expertise() {
                         <h3>Backend, APIs & Databases</h3>
 
                         <p>
-                            I develop backend applications, REST APIs and
-                            database-driven systems using Node.js, Laravel,
-                            PostgreSQL and MySQL.
+                            I design modular backend architectures and
+                            secure REST APIs, manage databases, implement
+                            authentication and build scalable server-side
+                            applications.
                         </p>
 
                         <div className="flex-chips">
@@ -101,16 +120,17 @@ function Expertise() {
                     <div className="skill">
                         <FontAwesomeIcon icon={faGitAlt} size="3x" />
 
-                        <h3>Tools & Development Workflow</h3>
+                        <h3>AI Integration, Testing & Tools</h3>
 
                         <p>
-                            I use modern development tools and collaborative
-                            workflows to manage projects, version code and
-                            work efficiently in a development environment.
+                            I integrate generative AI capabilities into
+                            web applications using LLMs, semantic search
+                            and RAG. I also apply testing practices,
+                            containerization and modern development workflows.
                         </p>
 
                         <div className="flex-chips">
-                            <span className="chip-title">Tools:</span>
+                            <span className="chip-title">Tools & Concepts:</span>
 
                             {labelsThird.map((label, index) => (
                                 <Chip
